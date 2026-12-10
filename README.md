@@ -35,10 +35,10 @@ The project includes the following tables:
 ## Dashboard Preview
 
 ### Overview Analysis
-![Overview Dashboard](Screenshots/overview-analysis.png)
+![Overview Analysis](overview-analysis.png)
 
 ### Transaction Details
-![Transaction Dashboard](Screenshots/transaction-details.png)
+![Transaction Details](transaction-details.png)
 
 ## Project Files
 
